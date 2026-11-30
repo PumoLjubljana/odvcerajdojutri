@@ -1,0 +1,54 @@
+/* ============================================================
+   barve
+   ============================================================ */
+
+:root {
+
+  /* --- Backgrounds --- */
+  --color-bg-base:        #ffffff;   /* Page background */
+  --color-bg-surface:     #40826d;   /* Cards, panels */
+  --color-bg-raised:      #1f2333;   /* Hover states, elevated elements */
+  --color-bg-header:      #039f3c;   /* Site header */
+  --color-bg-footer:      #0c0e14;   /* Site footer */
+
+  /* --- Accent (amber/gold) --- */
+  --color-accent:         #e83030;   /* Primary accent — buttons, highlights */
+  --color-accent-dim:     #b82020;   /* Darker accent — hover states */
+  --color-accent-glow:    rgba(232, 160, 48, 0.15); /* Soft glow for shadows */
+
+  /* --- Text --- */
+  --color-text-primary:   #2a238a;   /* Main body text */
+  --color-text-secondary: #0b069f;   /* Subdued / secondary text */
+  --color-text-muted:     #555d70;   /* Timestamps, labels, captions */
+  --color-text-inverted:  #0f1117;   /* Text on accent-colored backgrounds */
+
+  /* --- Borders & Dividers --- */
+  --color-border:         #272c3a;   /* Default border */
+  --color-border-subtle:  #1d2130;   /* Very light divider */
+  --color-border-accent:  #3086e8;   /* Accent-colored border */
+
+  /* --- Interactive --- */
+  --color-nav-active-bg:  #055f15;
+  --color-nav-active-text:#219bc1;
+  --color-nav-hover-bg:   rgba(232, 160, 48, 0.08);
+  --color-link:           #e8a030;
+  --color-link-hover:     #f0c060;
+
+  /* --- Tags --- */
+  --color-tag-bg:         rgba(232, 160, 48, 0.10);
+  --color-tag-text:       #e8a030;
+  --color-tag-border:     rgba(232, 160, 48, 0.25);
+
+  /* --- Waveform bar decoration --- */
+  --color-waveform:       #e8e830;
+  --color-waveform-dim:   rgba(232, 160, 48, 0.25);
+
+  /* --- Audio player --- */
+  --color-player-bg:      #0f1117;
+  --color-player-accent:  #e8a030;
+
+  /* --- Team avatars --- */
+  --color-avatar-bg:      #272c3a;
+  --color-avatar-text:    #e8a030;
+
+}
