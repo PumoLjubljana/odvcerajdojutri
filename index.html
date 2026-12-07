@@ -8,6 +8,83 @@
   <link rel="stylesheet" href="colors.css" />
   <link rel="stylesheet" href="style.css" />
   <link href="https://googleapis.com" rel="stylesheet" />
+    
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .hero-uredjeno {
+      background: linear-gradient(135deg, #e6f5ed 0%, #ffffff 100%);
+      max-width: 850px;
+      margin: 30px auto 40px auto;
+      padding: 50px 40px;
+      border-radius: 16px;
+      text-align: center;
+      border: 1px solid #cce8d9;
+      box-shadow: 0 8px 25px rgba(0, 153, 77, 0.08);
+    }
+
+    .projekt-znacka {
+      display: inline-block;
+      background-color: #00994d;
+      color: #ffffff;
+      font-size: 0.85em;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      padding: 6px 14px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+    }
+
+    .hero-uredjeno .hero-title {
+      margin-top: 0;
+      margin-bottom: 16px;
+      font-size: 2.6em;
+      color: #0f3d5e;
+    }
+
+    .hero-uredjeno .hero-subtitle {
+      max-width: 650px;
+      margin: 0 auto 28px auto;
+      font-size: 1.15em;
+      line-height: 1.6;
+      color: #3a506b;
+    }
+
+    .hero-gumbi {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .hero-gumb {
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .hero-gumb:hover {
+      transform: translateY(-2px);
+    }
+
+    .hero-gumb.glavni {
+      background-color: #00994d;
+      color: #ffffff;
+      box-shadow: 0 4px 10px rgba(0, 153, 77, 0.25);
+    }
+
+    .hero-gumb.stranski {
+      background-color: #ffffff;
+      color: #00994d;
+      border: 2px solid #00994d;
+    }
+  </style>
+</head>
+
   <style>
     body {
       background-color: #f4f7f6;
