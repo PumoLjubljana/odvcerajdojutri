@@ -330,7 +330,6 @@
               </audio>
             </div>
           </article>
-
           <!-- Audio Item 5 -->
           <article class="audio-item">
             <div class="audio-meta">
@@ -340,7 +339,7 @@
                 <p class="track-desc"></p>
               </div>
             </div>
-                        <div class="audio-player-wrap">
+            <div class="audio-player-wrap">
               <audio controls preload="metadata">
                 <source src="media/glas.mp3" type="audio/mpeg" />
                 Your browser does not support the audio element.
@@ -358,7 +357,6 @@
     <div class="container">
       <div class="kartica">
         <div class="section-header">
-
           <img src="media/logo.png" alt="" class="tab-logo">
           <p class="eyebrow">Projektno učenje mladih odraslih</p>
           <h2 class="section-title">O Nas</h2>
@@ -366,27 +364,23 @@
 
         <div class="O Nas-layout">
           <div class="O Nas-primary">
-            <p class="O Nas-lead">Pumo je program, ki vklučuje mlade od 15 do 29 leta starosti, ki je namenjen dokončanju izobraževanja oziroma iskanju nove zaposlitve.</p>
-            <br>
+            <p class="O Nas-lead">PUM-O+ je program, ki vključuje mlade od 15. do 29. leta starosti in je namenjen dokončanju izobraževanja oziroma iskanju nove zaposlitve.</p>
           </div>
           <aside class="O Nas-sidebar">
-
             <div class="sidebar-block">
               <h4>Nahajamo se v:</h4>
               <p class="sidebar-value">Ljubljani</p>
             </div>
-            
-            </div>
           </aside>
         </div>
+      </div> <!-- zapre kartico O Nas -->
+    </div> <!-- zapre container -->
+  </section> <!-- zapre zavihek O Nas -->
 
-
-      </div>
-    </section>
-
-    <!-- Kontakt TAB -->
-    <section id="tab-Kontakt" class="tab-panel">
-      <div class="container">
+  <!-- Kontakt TAB -->
+  <section id="tab-Kontakt" class="tab-panel">
+    <div class="container">
+      <div class="kartica">
         <div class="section-header">
           <img src="media/logo.png" alt="" class="tab-logo">
           <p class="eyebrow"></p>
@@ -395,7 +389,7 @@
 
         <div class="Kontakt-layout">
           <div class="Kontakt-primary">
-            <p class="Kontakt-intro">Kontaktirajte nas, če se želite pridružiti, nam kaj povedati.</p>
+            <p class="Kontakt-intro">Kontaktirajte nas, če se želite pridružiti ali nam kaj povedati.</p>
 
             <div class="Kontakt-list">
               <div class="Kontakt-entry">
@@ -409,52 +403,53 @@
               </div>
             </div>
           </div>
-
-
         </div>
-      </div>
-    </section>
+      </div> <!-- zapre kartico Kontakt -->
+    </div> <!-- zapre container -->
+  </section> <!-- zapre zavihek Kontakt -->
 
-  </main>
+</main>
 
 <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <span class="footer-logo">
-        <img src="pumologo.jpg" alt="" class="footer-img" style="height: 25px; width: auto; border-radius: 4px; vertical-align: middle;"> Od včeraj do jutri
-      </span>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span class="footer-logo">
+      <img src="pumologo.jpg" alt="" class="footer-img" style="height: 25px; width: auto; border-radius: 4px; vertical-align: middle;"> Od včeraj do jutri
+    </span>
 
-      <div class="footer-partners">
-        <img src="feel.jpg" alt="I feel Slovenia" class="partner-logo">
-        <img src="eu.jpg" alt="Sofinancira Evropska unija" class="partner-logo">
-        <img src="zrsz.png" alt="Zavod Republike Slovenije za zaposlovanje" class="partner-logo">
-      </div>
-
+    <div class="footer-partners">
+      <img src="feel.jpg" alt="I feel Slovenia" class="partner-logo">
+      <img src="eu.jpg" alt="Sofinancira Evropska unija" class="partner-logo">
+      <img src="zrsz.png" alt="Zavod Republike Slovenije za zaposlovanje" class="partner-logo">
     </div>
-  </footer>
+  </div>
+</footer>
 
-  <script>
-    // Tab switching
-    const navBtns = document.querySelectorAll('.nav-btn');
-    const panels = document.querySelectorAll('.tab-panel');
+<script>
+  // Tab switching
+  const navBtns = document.querySelectorAll('.nav-btn');
+  const panels = document.querySelectorAll('.tab-panel');
 
-    navBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        const target = btn.dataset.tab;
-        navBtns.forEach(b => b.classList.remove('active'));
-        panels.forEach(p => p.classList.remove('active'));
-        btn.classList.add('active');
-        document.getElementById('tab-' + target).classList.add('active');
-      });
+  navBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.tab;
+      navBtns.forEach(b => b.classList.remove('active'));
+      panels.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-' + target).classList.add('active');
     });
+  });
 
-    // Mobile nav toggle
-    const mobileBtn = document.querySelector('.mobile-menu-btn');
-    const mainNav = document.querySelector('.main-nav');
-    mobileBtn.addEventListener('click', () => {
-      mainNav.classList.toggle('open');
-    });
-  </script>
+  // Mobile nav toggle
+  const mobileBtn = document.querySelector('.mobile-menu-btn');
+  const mainNav = document.querySelector('.main-nav');
+  mobileBtn.addEventListener('click', () => {
+    mainNav.classList.toggle('open');
+  });
+</script>
+</body>
+</html>
+
 
 </body>
 </html>
