@@ -258,14 +258,21 @@
     </div>
     </section> 
 
-          <!-- Intervjuji TAB -->
+         <!-- Intervjuji TAB -->
     <section id="tab-Intervjuji" class="tab-panel">
       <div class="container">
-        <div class="kartica">
-          <h2>Intervjuji</h2>
-          <p>Vabljeni k poslušanju intervjujev, ki smo jih opravili z mlajšo in starejšo generacijo. Naj vam bo poslušanje v užitek in upamo, da vam vzbudi radovednost. 
-Vse posnetke opravljenih intervjujev hranimo v našem arhivu, saj je nabor preobsežen za objavo na spletni strani.</p>
+        <div class="kartica" style="position: relative; overflow: hidden;">
+          <!-- Prosojni logotip v ozadju -->
+          <img src="pumologo.jpg" alt="" aria-hidden="true" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); height: 210px; width: auto; opacity: 0.12; mix-blend-mode: multiply; pointer-events: none; z-index: 0;" />
+
+          <!-- Besedilo v ospredju -->
+          <div style="position: relative; z-index: 1;">
+            <h2>Intervjuji</h2>
+            <p>Vabljeni k poslušanju intervjujev, ki smo jih opravili z mlajšo in starejšo generacijo. Naj vam bo poslušanje v užitek in upamo, da vam vzbudi radovednost. 
+            Vse posnetke opravljenih intervjujev hranimo v našem arhivu, saj je nabor preobsežen za objavo na spletni strani.</p>
+          </div>
         </div>
+        
         <!-- Kartice za intervjuje 1–5 -->
         <div class="kartica"><h3>Intervju 1</h3><audio controls style="width: 100%;"><source src="media/erna.mp3" type="audio/mpeg" /></audio></div>
         <div class="kartica"><h3>Intervju 2</h3><audio controls style="width: 100%;"><source src="media/joze.mp3" type="audio/mpeg" /></audio></div>
@@ -274,6 +281,7 @@ Vse posnetke opravljenih intervjujev hranimo v našem arhivu, saj je nabor preob
         <div class="kartica"><h3>Intervju 5</h3><audio controls style="width: 100%;"><source src="media/glas.mp3" type="audio/mpeg" /></audio></div>
       </div>
     </section>
+
 
 
        <!-- O nas TAB -->
