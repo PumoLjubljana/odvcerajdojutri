@@ -131,7 +131,7 @@
   <header class="site-header">
     <div class="header-inner">
       <div class="logo" style="display: flex; align-items: center; gap: 14px;">
-        <img src="pumologo.jpg" alt="Od včeraj do jutri logo" style="height: 75px !important; width: auto !important; max-height: none !important; border-radius: 6px;" />
+        <img src="pumologo.jpg" alt="Od včeraj do jutri logo" style="height: 75px !important; width: 75px !important; max-width: none !important; max-height: none !important; object-fit: cover; border-radius: 8px;" />
         <span class="logo-text">Od včeraj do jutri</span>
       </div>
       <nav class="main-nav">
@@ -160,21 +160,28 @@
   <!-- MAIN CONTENT -->
   <main class="main-content">
 
-    <!-- O Projektu TAB -->
+<!-- O Projektu TAB -->
     <section id="tab-O Projektu" class="tab-panel active">
       <div class="container">
-              <div class="page-hero hero-uredjeno">
-          <span class="projekt-znacka">PUM-O+ Ljubljana • Raziskovalni projekt</span>
-          <h1 class="hero-title">Od včeraj do jutri</h1>
-          <p class="hero-subtitle">
-            Skozi pogovore in spomine različnih generacij smo odkrivali, kako so se šolske klopi, pravila, malica in odnosi med učenci ter učitelji spreminjali skozi čas.
-          </p>
-          
-          <div class="hero-gumbi">
-            <a href="#sola-danes" class="hero-gumb glavni">Šola danes ↓</a>
-            <a href="#sola-nekoc" class="hero-gumb stranski">Šola nekoč ↓</a>
+        <div class="page-hero hero-uredjeno">
+          <!-- Prosojni logotip v ozadju -->
+          <img src="pumologo.jpg" alt="" aria-hidden="true" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); height: 290px; width: auto; opacity: 0.14; mix-blend-mode: multiply; pointer-events: none; z-index: 0;" />
+
+          <!-- Besedilo in gumbi v ospredju -->
+          <div style="position: relative; z-index: 1;">
+            <span class="projekt-znacka">PUM-O+ Ljubljana • Raziskovalni projekt</span>
+            <h1 class="hero-title">Od včeraj do jutri</h1>
+            <p class="hero-subtitle">
+              Skozi pogovore in spomine različnih generacij smo odkrivali, kako so se šolske klopi, pravila, malica in odnosi med učenci ter učitelji spreminjali skozi čas.
+            </p>
+            
+            <div class="hero-gumbi">
+              <a href="#sola-danes" class="hero-gumb glavni">Šola danes ↓</a>
+              <a href="#sola-nekoc" class="hero-gumb stranski">Šola nekoč ↓</a>
+            </div>
           </div>
         </div>
+
 
 
              <div class="O Projektu-body">
